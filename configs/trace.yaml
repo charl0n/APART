@@ -1,0 +1,16 @@
+# DARPA TC Engagement 3 - TRACE
+seed: 2025
+
+model:
+  hidden_dim: 64
+  num_layers: 3          # GraphSAGE encoder layers, including the output layer
+  embedding_dim: 32
+  dropout: 0.3
+
+training:
+  batch_size: 1024
+  pretrain_epochs: 80
+  joint_epochs: 20
+  pretrain_lr: 0.001
+  joint_lr: 0.001
+  weight_decay: 0.0005

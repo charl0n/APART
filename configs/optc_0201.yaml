@@ -1,0 +1,16 @@
+# OpTC - host SysClient0201
+seed: 2025
+
+model:
+  hidden_dim: 64
+  num_layers: 3          # GraphSAGE encoder layers, including the output layer
+  embedding_dim: 64
+  dropout: 0.3
+
+training:
+  batch_size: 256
+  pretrain_epochs: 20
+  joint_epochs: 2
+  pretrain_lr: 0.002
+  joint_lr: 0.001
+  weight_decay: 0.0005

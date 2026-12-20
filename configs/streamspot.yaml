@@ -1,0 +1,16 @@
+# StreamSpot
+seed: 2025
+
+model:
+  hidden_dim: 64
+  num_layers: 3          # GraphSAGE encoder layers, including the output layer
+  embedding_dim: 32
+  dropout: 0.3
+
+training:
+  batch_size: 32
+  pretrain_epochs: 10
+  joint_epochs: 5
+  pretrain_lr: 0.001
+  joint_lr: 1.0e-7
+  weight_decay: 0.0005
